@@ -1,3 +1,9 @@
+// I apologize for the confusion... 
+// this could very well actually be assignment 8
+// I was thrown off with the PDF being titled Assignment 6 
+// and opted to call assignment 9 assignment 8 as it corresponded 
+// to what we were doing in class when assignment 8 was due 
+
 //here's the imports you will need to start, and i've left some code with some blanks for you to figure out 
 
 import java.io.*;
